@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('maceiopop.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.imagem-principal {
+    display: block; /* Exibe a imagem como um bloco para permitir centralização */
+    margin: 20px auto; /* Centraliza a imagem horizontalmente */
+    border-radius: 10px; /* Adiciona bordas arredondadas para um visual mais suave */
+}
+
+.titulo-principal {
+    text-align: center;
+    color: #4f4f4f;
+    margin-top: 20px;
+    font-size: 45px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Adiciona sombra ao texto para melhor legibilidade */
+}
+
+.subtitulo {
+    text-align: center;
+    color: #050505;
+    margin-top: 10px;
+    font-size: 25px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* Adiciona sombra ao texto para melhor legibilidade */
+}
+
+.descricaoFTprincial {
+    text-align: center;
+    color: #4f4f4f;
+    margin-top: 10px;
+    font-size: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* Adiciona sombra ao texto para melhor legibilidade */
+}
+
+.texto1 {
+    text-align: center;
+    color: #202020;
+    margin-top: 20px;
+    font-size: 20px;
+    padding: 16px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* Adiciona sombra ao texto para melhor legibilidade */
+}
+
+.textarea {
+    width: 50%;
+    resize: none;
+    background: transparent;
+    outline: none;
+    padding: 8px;
+    color: #070707;
+    font-size: 15px;
+}
+
+.botao {
+    width: 20%;
+    padding: 15px 24px;
+    background-color: #083e93;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease; /* Adiciona uma transição suave para a mudança de cor */
+}
+
+.bloco-bairro {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #194166;
+    padding: 20px;
+    margin-top: 30px;
+    width: 80%;
+    height: 500px;
+    color: #fafafa;
+}
+
+.descricaoBairro {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    padding: 8px;
+    color: #ffffff;
+    font-size: 15px;
+
+}
